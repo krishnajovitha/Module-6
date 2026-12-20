@@ -26,7 +26,7 @@ To write a Python program that demonstrates **operator overloading** by overload
 
 ## 💻 Program
 ```
-`
+
 class A:
     def __init__(self, a):
         self.a = a
@@ -45,8 +45,8 @@ print(ob1 < ob2)
 
 ```
 ## Output
-```
-ob1 is less than ob2
-```
+
+<img width="1520" height="562" alt="{FAB87A35-3C3D-4B12-84E1-599ED4641735}" src="https://github.com/user-attachments/assets/d5455728-0c37-44f4-ba64-31529de8f396" />
+
 ## Result
 Thus, the Python program to demonstrate operator overloading by overloading the less than (<) operator using a custom class was executed successfully.
