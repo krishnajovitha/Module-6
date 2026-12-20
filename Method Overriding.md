@@ -32,9 +32,8 @@ for obj in (obj_goldfish, obj_hammerhead):
     obj.type()
 ```
 ## OUTPUT
-```
-fish
-shark
-```
+
+<img width="1515" height="513" alt="{FA75C83C-4C42-47EB-80D1-8AA31AE09C30}" src="https://github.com/user-attachments/assets/894d1983-97c6-41de-bca9-799742ae50a4" />
+
 ## RESULT
 Thus , This program demonstrates method overriding: the Shark child class overrides the type() method of the parent class Fish.
